@@ -1,1 +1,1 @@
-Welcome to the refero wiki!
+[What is Refero?](/What-is-Refero)

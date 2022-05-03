@@ -7,4 +7,5 @@ The website Quora has a vast array of topics listed where people are able to ask
 In true Jeopardy tradition, users will be able to log in and provide answers for other users to ponder and post what Jeopardy-style questions could match up with the answers provided. 
 
 [What is the MVP?](./What-is-the-MVP)
+
 [What is the Schema?](./What-is-the-Schema)
